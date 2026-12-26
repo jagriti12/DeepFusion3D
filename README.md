@@ -6,6 +6,8 @@ This repository accompanies the paper:
 
 > Chatterjee J., Chatterjee S., Alaeen S., Berwick R., Gruebele M., Landes C.F. "DeepFusion3D: A Noise-Aware Multimodal Deep Learning Framework for Detection of Transitions between States in 3D Single-Particle Tracking." *Journal of Chemical Physics* (2027, in revision).
 > Preprint: bioRxiv 2026, [doi:10.64898/2026.12.12.773559](https://doi.org/10.64898/2026.12.12.773559)
+**Data deposit (model weights, training arrays, experimental data):** [10.5281/zenodo.25644999](https://doi.org/10.5281/zenodo.25644999)
+
 
 ---
 

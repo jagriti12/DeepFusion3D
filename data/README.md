@@ -4,7 +4,7 @@ This folder holds **one small example window** (`test_sample.npz`, ~5 MB) that l
 
 The **full training arrays** (~20 GB) and **experimental trajectories** (~1 GB) are too large for GitHub. They live on Zenodo:
 
-**DOI:** [10.5281/zenodo.XXXXXXX](https://doi.org/10.5281/zenodo.XXXXXXX)
+**DOI:** [10.5281/zenodo.25644999](https://doi.org/10.5281/zenodo.25644999)
 
 ### What's on Zenodo
 
@@ -29,7 +29,7 @@ print(list(d.keys()))   # ['vox', 'kde_xy', 'kde_xz', 'kde_yz', 'state_bins', 't
 ```bash
 # via zenodo_get
 pip install zenodo-get
-zenodo_get 10.5281/zenodo.XXXXXXX
+zenodo_get 10.5281/zenodo.25644999
 ```
 
 See `../ZENODO_MANIFEST.md` (in the repo root) for the complete file list.

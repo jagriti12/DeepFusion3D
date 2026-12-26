@@ -65,7 +65,7 @@ If prompted for authentication, use a GitHub personal access token (Settings →
    - Related identifiers: add the GitHub repo URL (`isSupplementTo`), bioRxiv DOI (`isSupplementTo`)
 4. Upload the files listed in `ZENODO_MANIFEST.md` sections 1-6. For files above 100 MB, use the Zenodo Python client or the web uploader's chunked upload.
 5. **Save as draft first** (do not publish until the paper is accepted).
-6. Zenodo assigns a DOI (format: `10.5281/zenodo.XXXXXXX`). Copy it.
+6. Zenodo assigns a DOI (format: `10.5281/zenodo.25644999`). Copy it.
 
 ---
 
@@ -73,11 +73,11 @@ If prompted for authentication, use a GitHub personal access token (Settings →
 
 **A.** In the manuscript (`Main_Manuscript_REV1.docx`):
 - Open the Data Availability section
-- Replace `10.5281/zenodo.XXXXXXX` with the real DOI (keep the blue font)
+- Replace `10.5281/zenodo.25644999` with the real DOI (keep the blue font)
 
 **B.** In the GitHub README (`github_repo_DeepFusion3D/README.md`):
 - Open README.md
-- Add a line near the top: `**Data deposit:** https://doi.org/10.5281/zenodo.XXXXXXX`
+- Add a line near the top: `**Data deposit:** https://doi.org/10.5281/zenodo.25644999`
 - `git add README.md && git commit -m "Add Zenodo DOI" && git push`
 
 ---

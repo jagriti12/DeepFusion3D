@@ -2,7 +2,7 @@
 
 What goes in the Zenodo deposit (everything too big for GitHub), what each file is, and where it comes from on disk.
 
-**Target DOI:** 10.5281/zenodo.XXXXXXX (fill in after deposit is created)
+**Target DOI:** 10.5281/zenodo.25644999 (fill in after deposit is created)
 **Title:** DeepFusion3D — trained models and datasets
 **License:** CC-BY-4.0 (data), MIT (code mirror)
 **Related identifier:** doi:10.64898/2026.12.12.773559 (bioRxiv preprint) — isSupplementTo
