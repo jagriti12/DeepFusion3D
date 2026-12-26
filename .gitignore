@@ -1,0 +1,33 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+.venv/
+venv/
+.env
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Model checkpoints, training outputs (these live on Zenodo)
+*.pt
+*.pth
+runs/
+sim_clean/
+sim_noise/
+npz_mmap_cache/
+
+# Large data (these live on Zenodo)
+*.npz
+!data/test_sample.npz
+*.h5
+*.hdf5
+
+# IDE
+.vscode/
+.idea/
+.DS_Store
+
+# OS
+Thumbs.db

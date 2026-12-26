@@ -1,0 +1,40 @@
+cff-version: 1.2.0
+message: "If you use DeepFusion3D, please cite the paper and this repository."
+title: "DeepFusion3D: A Noise-Aware Multimodal Deep Learning Framework for Detection of Transitions between States in 3D Single-Particle Tracking"
+authors:
+  - family-names: Chatterjee
+    given-names: Jagriti
+    orcid: ""
+  - family-names: Chatterjee
+    given-names: Subhojyoti
+  - family-names: Alaeen
+    given-names: S.
+  - family-names: Berwick
+    given-names: R.
+  - family-names: Gruebele
+    given-names: M.
+  - family-names: Landes
+    given-names: C. F.
+version: "1.0.0"
+date-released: 2027-01-16
+license: MIT
+repository-code: "https://github.com/jagriti12/DeepFusion3D"
+preferred-citation:
+  type: article
+  authors:
+    - family-names: Chatterjee
+      given-names: Jagriti
+    - family-names: Chatterjee
+      given-names: Subhojyoti
+    - family-names: Alaeen
+      given-names: S.
+    - family-names: Berwick
+      given-names: R.
+    - family-names: Gruebele
+      given-names: M.
+    - family-names: Landes
+      given-names: C. F.
+  title: "DeepFusion3D: A Noise-Aware Multimodal Deep Learning Framework for Detection of Transitions between States in 3D Single-Particle Tracking"
+  journal: "Journal of Chemical Physics"
+  year: 2027
+  doi: "10.64898/2026.12.12.773559"
